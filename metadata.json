@@ -1,0 +1,6 @@
+{
+  "name": "Kessler Park Dental",
+  "description": "Gentle, modern dental care for the whole family in Oak Cliff, Dallas by Dr. Jayme Martinez, DDS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
